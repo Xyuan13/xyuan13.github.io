@@ -33,18 +33,107 @@ section+section{margin-top:25px}#research,#projects{border-top:1px solid var(--l
 .project-result>div{display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;color:var(--ink)}
 .project-result strong{font-size:1.04rem}.project-result a{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:540px){.project-result>div{grid-template-columns:1fr}}
-#education{border-top:1px solid var(--line);padding-top:22px}#education article+article{margin-top:16px}.calligraphy-results{display:grid;grid-template-columns:1fr 1.2fr auto;align-items:start;gap:14px;border-top:1px solid var(--line);padding-top:14px}.calligraphy-results h4{font:500 .8rem system-ui;text-transform:uppercase;color:var(--muted);margin:0 0 6px}.calligraphy-results strong{color:var(--ink)}.calligraphy-results>div:first-child strong{color:#845c15}.calligraphy-results img{width:110px;height:auto;align-self:end;justify-self:end}@media(max-width:600px){.calligraphy-results{grid-template-columns:1fr 1fr}.calligraphy-results img{grid-column:1/-1}}.identity{font-weight:650;color:var(--link)}main>div{min-width:0}.interests{align-items:center;flex-wrap:nowrap;overflow-x:auto;padding-inline-start:8px;margin:0 0 14px;gap:4px}.interests h3{margin:0 3px 0 0;font-size:.94rem;white-space:nowrap}.interests span{flex:none;white-space:nowrap;font-size:.78rem;padding:3px 5px}.card h4+ul:not(.project-tags){padding-left:1.2rem}.card h4+ul:not(.project-tags) li+li{margin-top:.5rem}.project-tags{align-items:center}.project-tags li{display:inline-flex;align-items:center;line-height:1.4;white-space:nowrap}.card h4:has(+.project-tags){margin-bottom:6px}.card h4+.project-tags{margin-top:0}.research-overview{width:70%;margin:22px auto}.research-overview img{display:block;width:100%;height:auto}.highlights{position:relative;margin:22px 0}.highlights img{display:block;width:100%;height:auto}.highlights a{position:absolute;border-radius:3px}.highlights a:is(:hover,:focus-visible){outline:2px solid #3567ac;background:#3767ac15}</style></head><body id="home"><div class="wrap"><header><a class="brand" href="#home">Yuan Xie</a><nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#education">Education</a></nav></header>
+#education{border-top:1px solid var(--line);padding-top:22px}#education article+article{margin-top:16px}.calligraphy-results{display:grid;grid-template-columns:1fr 1.2fr auto;align-items:start;gap:14px;border-top:1px solid var(--line);padding-top:14px}.calligraphy-results h4{font:500 .8rem system-ui;text-transform:uppercase;color:var(--muted);margin:0 0 6px}.calligraphy-results strong{color:var(--ink)}.calligraphy-results>div:first-child strong{color:#845c15}.calligraphy-results img{width:110px;height:auto;align-self:end;justify-self:end}@media(max-width:600px){.calligraphy-results{grid-template-columns:1fr 1fr}.calligraphy-results img{grid-column:1/-1}}.identity{font-weight:650;color:var(--link)}main>div{min-width:0}.interests{align-items:center;flex-wrap:nowrap;overflow-x:auto;padding-inline-start:8px;margin:0 0 14px;gap:4px}.interests h3{margin:0 3px 0 0;font-size:.94rem;white-space:nowrap}.interests span{flex:none;white-space:nowrap;font-size:.78rem;padding:3px 5px}.card h4+ul:not(.project-tags){padding-left:1.2rem}.card h4+ul:not(.project-tags) li+li{margin-top:.5rem}.project-tags{align-items:center}.project-tags li{display:inline-flex;align-items:center;line-height:1.4;white-space:nowrap}.card h4:has(+.project-tags){margin-bottom:6px}.card h4+.project-tags{margin-top:0}.research-overview{width:70%;margin:22px auto}.research-overview img{display:block;width:100%;height:auto}.highlights{position:relative;margin:22px 0}.highlights img{display:block;width:100%;height:auto}.highlights a{position:absolute;border-radius:3px}.highlights a:is(:hover,:focus-visible){outline:2px solid #3567ac;background:#3767ac15}
+:root{--ink:#192e40;--body:#30373c;--link:#165c83;--line:#d8dfe3;--muted:#52636f}
+body{font:17px/1.55 Georgia,"Times New Roman",serif}
+header{padding:19px 0 15px}
+.brand{font-size:1.24rem;font-weight:normal}
+nav,.links,small,.paper a,.project-tags,.interests,.card h4,.project-result a{font-family:"Helvetica Neue",Arial,sans-serif}
+nav{gap:22px}nav a{font-size:.9rem}a{text-underline-offset:3px}
+main{margin-top:40px}
+h1,h2{font-weight:normal;letter-spacing:-.02em}
+h1{font-size:1.95rem}h2{font-size:1.63rem;margin-bottom:16px}
+h3{font-size:1.14rem;font-weight:bold}
+aside p{line-height:1.45;color:var(--muted)}
+.links{font-size:.88rem}
+.highlights{margin:20px 0 14px}
+.interests{gap:0;margin-bottom:17px}
+.interests h3{font-size:.9rem;margin-right:10px}
+.interests span,.project-tags li{background:none;border-radius:0;color:#465e6c;padding:0;font-size:.82rem}
+.interests span+span,.project-tags li+li{border-left:1px solid #c4d0d7;padding-left:8px;margin-left:8px}
+section+section{margin-top:34px}
+.paper{align-items:start;gap:24px;margin:22px 0 29px}
+.paper p,.card p{font-size:1.01rem;margin:4px 0}
+.paper small, #education small{font-size:.85rem;color:var(--muted)}
+.paper .thumb{border-color:#dbe4ed}
+@media(min-width:611px){
+  .paper{grid-template-columns:minmax(0,1fr) clamp(130px,17vw,184px)}
+  .paper .thumb{grid-area:1/2}
+  .paper>div{grid-area:1/1}
+}
+#projects .cards{gap:26px}
+#projects .cards .card{--accent:var(--link);border:0;border-radius:0;padding:0}
+#projects .cards .card+.card{border-top:1px solid var(--line);padding-top:24px}
+#projects .card h3{font-size:1.25rem}
+#projects .card>small{color:var(--muted);font-size:.84rem}
+.card h4{font-size:.9rem;margin:15px 0 5px;color:var(--ink)}
+.card ul{margin-top:6px}.project-tags{gap:6px 0}
+.project-result,.calligraphy-results{padding-top:6px;border:0}
+.project-result h4,.calligraphy-results h4{text-transform:none;letter-spacing:0;margin:0 0 5px;font-size:.9rem}
+.project-result a{font-size:.92rem;font-weight:500;text-decoration:none}
+.calligraphy-results>div:first-child strong{color:var(--ink)}
+@media(max-width:740px){nav{gap:10px}.interests{flex-wrap:wrap;row-gap:6px}.interests h3{width:100%}.project-tags li{white-space:normal}}
+@media(max-width:610px){header{flex-wrap:wrap}.paper{gap:10px}body{font-size:16px}}
+
+.research-digest{margin:28px 0 20px;padding:15px 0 18px;border-block:2px solid #345771}
+.research-digest figcaption{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px;margin-bottom:13px}
+.research-digest h3{font-size:1.36rem;font-weight:700;color:#183e59;letter-spacing:-.015em}
+.research-digest i{font-size:.91rem;color:#53616a}
+.digest-columns{display:grid;grid-template-columns:1.55fr 1fr;gap:22px;font-size:.94rem;line-height:1.42}
+.digest-columns>div+div{border-left:1px solid var(--line);padding-left:22px}
+.digest-columns h4{font:normal small-caps 1rem Georgia,serif;letter-spacing:.055em;color:#455865;margin:0 0 9px}
+.digest-line{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:7px 0}
+.digest-line>:first-child{flex:none}
+.digest-line>:last-child{text-align:right;font-size:.902rem}
+.digest-line b{color:var(--ink);font-variant-numeric:lining-nums}
+.digest-columns .digest-line{flex-wrap:wrap;row-gap:2px}
+.model-entry>span:first-child{flex:0 1 auto}.model-entry .contributor{display:inline-block;font-size:.84rem;margin-left:3px}
+
+@media(max-width:950px){.digest-columns{grid-template-columns:1fr;gap:12px}.digest-columns>div+div{border:0;border-top:1px solid var(--line);padding:12px 0 0}}
+@media(max-width:430px){.digest-line{flex-wrap:wrap;gap:2px 10px}.digest-line>:last-child{text-align:left}}
+
+#projects .card{container-type:inline-size}
+.project-meta{display:grid;grid-template-columns:11.5rem minmax(0,1fr);align-items:baseline;gap:4px 12px;margin:12px 0 8px;padding:0}
+.project-meta+.project-meta{margin-top:0;margin-bottom:0}
+.card .project-meta h4{margin:0;font:600 .875rem/1.5 "Helvetica Neue",Arial,sans-serif;color:var(--ink)}
+.card .project-meta .project-tags,.project-meta>div{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 0;margin:0;padding:0}
+.project-meta .project-tags li,.project-meta strong,.project-meta a{font:400 .84rem/1.45 "Helvetica Neue",Arial,sans-serif;white-space:nowrap}
+.project-meta .project-tags li+li,.project-meta strong+strong{margin-left:7px;padding-left:7px;border-left:1px solid #c4d0d7}
+.project-meta .github-icon{width:1.1em;height:1.1em;vertical-align:-.17em;margin-right:.35em;fill:currentColor}
+@container (max-width: 710px){.project-meta{grid-template-columns:1fr;row-gap:3px}.project-meta+.project-meta{margin-top:10px}}
+
+:root{--ink:#22272b;--body:#22272b;--link:#205d86;--muted:#667078}
+h1,h2,#education h3{font-weight:700}
+h1{font-size:1.875rem}h2{font-size:1.625rem}
+h3{font-size:1.1875rem;font-weight:400}
+.research-digest h3{color:var(--ink)}
+.research-digest i,.digest-columns h4,.project-tags li,.card>p>em,.card .project-meta h4{color:var(--muted)}
+.card>h4{font-weight:500;font-size:.9375rem}
+.card .project-meta h4,.calligraphy-results>div:last-of-type strong{font-weight:400}
+.digest-line .analysis-link{color:var(--body)}
+</style></head><body id="home"><div class="wrap"><header><a class="brand" href="#home">Yuan Xie</a><nav aria-label="Main"><a href="#home">Home</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#education">Education</a></nav></header>
 <main><aside><img class="portrait" src="assets/yuan-xie.jpg" alt="Yuan Xie"><h1>Yuan Xie</h1><p>Ph.D. Student in AI<br>HKUST (Guangzhou)</p><div class="links"><a href="mailto:phoenixsysu@gmail.com">Email</a><a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en">Google Scholar</a></div></aside>
 <div><section><h2>About Me</h2>
-<p>I am a Ph.D. student in Artificial Intelligence at the Hong Kong University of Science and Technology (Guangzhou). My research focuses on advancing the <strong>reasoning and agentic capabilities of foundation models</strong> through reinforcement learning-based post-training, with particular expertise in multimodal reasoning and long-context understanding. I have published at CVPR, ICML, and NeurIPS, and my work has received <strong>1,000+ citations</strong> on <a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en">Google Scholar</a>.</p>
-<p>As a research intern at <a href="https://www.stepfun.com/">StepFun</a>, I made significant contributions to the development of the <a href="https://www.stepfun.com/step-5"><strong>Step 5 model series</strong></a>, the company's flagship foundation models for complex reasoning and agentic work. I led the development of scalable training data quality infrastructure across <strong>30+ domains</strong> and contributed to targeted optimization of model knowledge and reasoning capabilities.</p>
-<figure class="highlights"><img src="assets/research-highlights.png" width="1893" height="572" alt="Research Highlights. StepFun Step 5, a 600B flagship foundation model: 53% fewer output tokens versus Preview and an Artificial Analysis Intelligence Index of 40. Video-MTR at ICML 2026, REAL at NeurIPS 2026, and 1,000+ citations."><a href="https://www.stepfun.com/step-5" aria-label="StepFun · Step 5" title="StepFun · Step 5" style="left:3.5341%;top:45.0075%;width:25.8604%;height:12.6259%"></a><a href="https://github.com/stepfun-ai/Step-5-Preview/blob/main/CONTRIBUTORS.md" aria-label="Official Contributor" title="Official Contributor" style="left:3.5341%;top:82.0423%;width:12.3766%;height:7.1214%"></a><a href="https://www.stepfun.com/step-5" aria-label="Model Overview" title="Model Overview" style="left:19.8526%;top:82.0423%;width:10.2822%;height:7.1214%"></a><a href="https://artificialanalysis.ai/models/step-5" aria-label="Artificial Analysis" title="Artificial Analysis" style="left:40.1112%;top:70.0711%;width:18.4713%;height:7.7362%"></a><a href="https://arxiv.org/abs/2508.20478" aria-label="Video-MTR" title="Video-MTR" style="left:64.0645%;top:42.5579%;width:14.7767%;height:11.6042%"></a><a href="https://arxiv.org/abs/2508.20478" aria-label="ICML 2026: Video-MTR" title="ICML 2026: Video-MTR" style="left:80.7514%;top:43.3808%;width:13.2366%;height:9.9779%"></a><a href="https://openreview.net/forum?id=ZUmUvF2Vx9" aria-label="REAL" title="REAL" style="left:64.0645%;top:61.1050%;width:14.7767%;height:11.6042%"></a><a href="https://openreview.net/forum?id=ZUmUvF2Vx9" aria-label="NeurIPS 2026: REAL" title="NeurIPS 2026: REAL" style="left:80.7514%;top:60.0830%;width:13.4224%;height:9.9779%"></a><a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en" aria-label="Google Scholar" title="Google Scholar" style="left:83.1545%;top:84.0360%;width:11.3279%;height:8.7578%"></a></figure>
-<div class="interests tags"><h3>Research Interests</h3><span>Agentic Reasoning</span><span>Reinforcement Learning</span><span>Post-training</span><span>Multimodal Foundation Models</span></div>
+<p>I am a Ph.D. student in Artificial Intelligence at the Hong Kong University of Science and Technology (Guangzhou). My research focuses on advancing the <strong>reasoning and agentic capabilities of foundation models</strong> through post-training, with particular expertise in multimodal reasoning and long-context understanding. I have published at CVPR, ICML, and NeurIPS, and my work has received <strong>1,400+ citations</strong> on <a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en">Google Scholar</a>.</p>
+<p>As a research intern at <a href="https://www.stepfun.com/">StepFun</a>, I made significant contributions to the development of the <a href="https://www.stepfun.com/step-5"><strong>Step 5 model series</strong></a>, the company's flagship foundation models for complex reasoning and agentic work. I led the development of an LLM-based training data auditing system spanning 30+ domains and contributed to targeted optimization of model knowledge and reasoning capabilities.</p>
+<figure class="research-digest" aria-labelledby="digest-title">
+<figcaption><h3 id="digest-title">Research Highlights</h3><i>Selected contributions in foundation models and agentic reasoning</i></figcaption>
+<div class="digest-columns">
+<div><h4>Industrial Research</h4>
+<div class="digest-line model-entry"><span><b><a href="https://www.stepfun.com/step-5">StepFun · Step 5</a></b> (600B flagship model)</span><a class="contributor" href="https://github.com/stepfun-ai/Step-5-Preview/blob/main/CONTRIBUTORS.md">Official Contributor</a></div>
+<div class="digest-line"><span><a class="analysis-link" href="https://artificialanalysis.ai/models/step-5">Artificial Analysis</a></span><span><b>40</b> Intelligence Index</span></div>
+<div class="digest-line"><span>Token Efficiency</span><span title="Artificial Analysis Intelligence Index: 53.2K vs. 58.4K output tokens per task for the median model in the same price tier"><b>9% fewer</b> output tokens vs. price-tier median</span></div>
+</div>
+<div><h4>Academic Research</h4>
+<div class="digest-line"><b><a href="https://arxiv.org/abs/2508.20478">Video-MTR</a></b><a href="https://arxiv.org/abs/2508.20478">ICML 2026</a></div>
+<div class="digest-line"><b><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">REAL</a></b><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">NeurIPS 2026</a></div>
+<div class="digest-line"><span><b>1,400+ citations</b></span><a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en">Google Scholar</a></div>
+</div></div></figure>
 <p>Beyond foundation model research, I have extensive industry experience in AI research, product development, and technical leadership. Previously, I served as a product line director and research lead at an AI startup, overseeing the development and commercialization of AI-powered educational products that reached <strong>200K+ users</strong>.</p>
 </section>
 <section id="research"><h2>Selected Publications</h2><article class="paper">
   <figure class="thumb"><span class="venue">NeurIPS</span><img src="assets/real.png" alt="REAL framework for evidence-aware long-video reasoning"></figure>
-  <div><h3>REAL: Reinforced Evidence-Aware Long Video Understanding</h3><p><b>Y. Xie</b>, T. Chen, D. Zhou, L. Ni</p><small>NeurIPS 2026</small><p>REAL searches for missing visual cues and cites the timestamps that support its answer.</p><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">Paper</a></div>
+  <div><h3>REAL: Reinforced Evidence-Aware Long Video Understanding</h3><p><b>Yuan Xie</b>, Tianshui Chen, Deyu Zhou, Lionel Ni</p><small>NeurIPS 2026</small><p>REAL searches for missing visual cues and cites the timestamps that support its answer.</p><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">Paper</a></div>
 </article>
 <article class="paper">
   <figure class="thumb"><span class="venue">ICML</span><img src="assets/video.png" alt="Video-MTR training framework"></figure>
@@ -53,30 +142,30 @@ section+section{margin-top:25px}#research,#projects{border-top:1px solid var(--l
 <article class="paper"><figure class="thumb"><span class="venue">TPAMI</span><img src="assets/tpami.png" alt="Facial expressions and the local regions used in graph learning"></figure><div><h3>Cross-Domain Facial Expression Recognition: A Unified Evaluation Benchmark and Adversarial Graph Learning</h3><p>Tianshui Chen, Tao Pu, Hefeng Wu, <b>Yuan Xie</b>, Lingbo Liu, Liang Lin</p><small>IEEE TPAMI 2022 · Vol. 44, No. 12</small><p>A common benchmark evaluates how well facial expression recognition models transfer across datasets.</p><a href="https://doi.org/10.1109/TPAMI.2021.3131222">Paper</a> · <a href="https://github.com/HCPLab-SYSU/CD-FER-Benchmark">Code and data</a></div></article>
 <article class="paper">
   <figure class="thumb"><span class="venue">ACM MM</span><img src="assets/agra.png" alt="Feature distributions across facial expression datasets"></figure>
-  <div><h3>Adversarial Graph Representation Adaptation for Cross-Domain Facial Expression Recognition</h3><p><b>Y. Xie</b>, T. Chen, T. Pu, H. Wu, L. Lin</p><small>ACM Multimedia 2020 · Oral</small></div>
+  <div><h3>Adversarial Graph Representation Adaptation for Cross-Domain Facial Expression Recognition</h3><p><b>Yuan Xie</b>, Tianshui Chen, Tao Pu, Hefeng Wu, Liang Lin</p><small>ACM Multimedia 2020 · Oral</small></div>
 </article>
 <article class="paper"><figure class="thumb"><span class="venue">CVPR</span><img src="assets/flow.png" alt="Video frames and predicted saliency masks"></figure><div><h3>Flow Guided Recurrent Neural Encoder for Video Salient Object Detection</h3><p>Guanbin Li*, <b>Yuan Xie*</b>, Tianhao Wei, Keze Wang, Liang Lin</p><small>CVPR 2018 · Spotlight</small><small>*Equal contribution</small><a href="https://openaccess.thecvf.com/content_cvpr_2018/CameraReady/1226.pdf">Paper</a></div></article>
 <article class="paper"><figure class="thumb"><span class="venue">AAAI</span><img src="assets/weak.png" alt="Examples of weakly supervised saliency detection"></figure><div><h3>Weakly Supervised Salient Object Detection Using Image Labels</h3><p>Guanbin Li, <b>Yuan Xie</b>, Liang Lin</p><small>AAAI 2018 · Oral</small><a href="https://ojs.aaai.org/index.php/AAAI/article/view/12308">Paper</a></div></article>
 <article class="paper"><figure class="thumb"><span class="venue">CVPR</span><img src="assets/instance.png" alt="Input image, saliency mask, contours and instance labels"></figure><div><h3>Instance-Level Salient Object Segmentation</h3><p>Guanbin Li, <b>Yuan Xie</b>, Liang Lin, Yizhou Yu</p><small>CVPR 2017 · Spotlight</small><a href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Li_Instance-Level_Salient_Object_CVPR_2017_paper.pdf">Paper</a></div></article>
 <a href="https://scholar.google.com/citations?user=-wNnK4IAAAAJ&amp;hl=en">All publications on Google Scholar</a></section>
-<section id="projects"><h2>Selected Projects</h2><div class="cards"><article class="card"><small>Industrial Research</small><h3>Reasoning and Agentic Post-training for Foundation Models</h3><p><em>StepFun · 2026</em></p><p>I contributed to the development of the <a href="https://www.stepfun.com/step-5"><strong>Step 5 model series</strong></a>, StepFun's flagship foundation models for complex reasoning and agentic work.</p>
+<section id="projects"><h2>Selected Projects</h2><div class="cards"><article class="card"><small>Industrial Research</small><h3>Reasoning and Agentic Post-training for Foundation Models</h3><p><em>StepFun · 2026</em></p><p>I contributed to the development of the <a href="https://www.stepfun.com/step-5">Step 5 model series</a>, StepFun's flagship foundation models for complex reasoning and agentic work.</p>
 <h4>Technical Contributions</h4><ul>
-<li><strong>Scalable Training Data Quality Infrastructure.</strong> Led the design and development of an LLM-based data red-teaming system for auditing mid- and post-training data across <strong>30+ domains</strong>, proactively identifying critical quality risks overlooked by conventional rule-based validation. Integrated into StepFun's production data infrastructure, the system establishes a closed-loop audit-to-training mechanism that guides SFT and RL sample selection across successive model generations.</li>
-<li><strong>Targeted Knowledge and Reasoning Optimization.</strong> Contributed to evaluation-driven model optimization across knowledge-intensive and complex reasoning benchmarks, with technical contributions spanning targeted knowledge acquisition, reasoning data synthesis, reasoning pattern distillation, expert model training, and RFT-based data–model adaptation. Step 5 achieved <strong>50.1% accuracy on AA-Omniscience v1.1 (+13.7 pp)</strong> and <strong>43.5% on HLE-Diamond (+19.2 pp)</strong> over Step 5 Preview.</li></ul>
-<h4>Keywords</h4><ul class="project-tags" aria-label="Keywords"><li>Training Data Quality</li><li>Reasoning Distillation</li><li>Knowledge Acquisition</li></ul>
-<p><a href="https://www.stepfun.com/step-5">Model Overview</a> · <a href="https://github.com/stepfun-ai/Step-5-Preview/blob/main/CONTRIBUTORS.md">Official Contributors (Preview)</a></p></article>
+<li><em>Scalable Training Data Quality Infrastructure.</em> Led the design and development of an LLM-based data red-teaming system for auditing mid- and post-training data across <strong>30+ domains</strong>, proactively identifying critical quality risks overlooked by conventional rule-based validation. Integrated into StepFun's production data infrastructure, the system establishes a closed-loop audit-to-training mechanism that guides SFT and RL sample selection across successive model generations.</li>
+<li><em>Targeted Knowledge and Reasoning Optimization.</em> Contributed to evaluation-driven model optimization across knowledge-intensive and complex reasoning benchmarks, with technical contributions spanning targeted knowledge acquisition, reasoning data synthesis, reasoning pattern distillation, expert model training, and RFT-based data–model adaptation. Step 5 achieved <strong>50.1%</strong> accuracy on AA-Omniscience v1.1 (+13.7 pp) and <strong>43.5%</strong> on HLE-Diamond (+19.2 pp) over Step 5 Preview.</li></ul>
+<div class="project-meta"><h4>Keywords</h4><ul class="project-tags" aria-label="Keywords"><li>Training Data Quality</li><li>Reasoning Distillation</li><li>Knowledge Acquisition</li></ul></div>
+<div class="project-meta"><h4>GitHub</h4><div><a href="https://github.com/stepfun-ai/Step-5-Preview/blob/main/CONTRIBUTORS.md"><svg class="github-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.65 7.65 0 0 1 8 3.86c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>Official Contributors</a></div></div></article>
 <article class="card"><small>Frontier AI Research</small><h3>Reliable Agentic Reasoning for Long Video Understanding</h3>
 <p><em>HKUST (Guangzhou) · 2025–2026</em></p>
 <p>Developed reinforcement learning frameworks to address sparse visual evidence and hallucinations in long-video understanding, enabling multimodal foundation models to actively acquire information and perform reliable multi-turn reasoning.</p>
 <h4>Technical Contributions</h4><ul>
-<li><strong>Adaptive Multi-turn Reasoning (Video-MTR).</strong> Designed a multi-turn RL framework with bi-level rewards to jointly optimize answer correctness and evidence acquisition. Using only <strong>8K training samples</strong>, Video-MTR outperformed existing methods trained on 257K–4.4M samples.</li>
-<li><strong>Evidence-grounded Agentic Reasoning (REAL).</strong> Developed a closed-loop reasoning framework integrating active evidence retrieval and verification, with RLAIF-based post-training requiring no additional human evidence annotations. REAL outperformed its baseline using <strong>8× fewer frames</strong> and achieved state-of-the-art performance on video hallucination benchmarks.</li></ul>
-<h4>Keywords</h4><ul class="project-tags" aria-label="Keywords"><li>Agentic Reasoning</li><li>Multi-turn RL</li><li>Reward Design</li><li>RLAIF</li><li>Evidence Grounding</li></ul>
-<div class="project-result"><h4>First-author Publications</h4><div><strong><a href="https://proceedings.mlr.press/v306/xie26e.html">Video-MTR · ICML 2026</a></strong><strong><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">REAL · NeurIPS 2026</a></strong></div></div></article>
+<li><em>Adaptive Multi-turn Reasoning (Video-MTR).</em> Designed a multi-turn RL framework with bi-level rewards to jointly optimize answer correctness and evidence acquisition. Using only <strong>8K training samples</strong>, Video-MTR outperformed existing methods trained on 257K–4.4M samples.</li>
+<li><em>Evidence-grounded Agentic Reasoning (REAL).</em> Developed a closed-loop reasoning framework integrating active evidence retrieval and verification, with RLAIF-based post-training requiring no additional human evidence annotations. REAL outperformed its baseline using <strong>8× fewer frames</strong> and achieved state-of-the-art performance on video hallucination benchmarks.</li></ul>
+<div class="project-meta"><h4>Keywords</h4><ul class="project-tags" aria-label="Keywords"><li>Agentic Reasoning</li><li>Multi-turn RL</li><li>Reward Design</li><li>RLAIF</li><li>Evidence Grounding</li></ul></div>
+<div class="project-result project-meta"><h4>First-author Publications</h4><div><strong><a href="https://proceedings.mlr.press/v306/xie26e.html">Video-MTR · ICML 2026</a></strong><strong><a href="https://openreview.net/forum?id=ZUmUvF2Vx9">REAL · NeurIPS 2026</a></strong></div></div></article>
 <article class="card"><small>AI Product Commercialization</small><h3>AI-Powered Calligraphy Education Products</h3><p><em>Dark Matter AI · 2019–2023</em></p><p>Led the research, development, and commercialization of AI-powered calligraphy education products, transforming fine-grained visual recognition algorithms into scalable SaaS services and intelligent hardware. Oversaw the full product lifecycle, from algorithm development to commercial deployment, reaching 200K+ users.</p><ul class="project-tags" aria-label="Project topics"><li>Computer Vision</li><li>SaaS &amp; Hardware</li><li>Product Leadership</li></ul><div class="calligraphy-results"><div><h4>Real-world impact</h4><strong>200K+ Users</strong></div><div><h4>Product ownership</h4><strong>Research to commercialization</strong></div><img src="assets/calligraphy-analysis.gif" alt="Analysis of handwritten 渔: three strokes highlighted in red, vertical center spacing of 37% and 23% of character height, and a left-to-right component width ratio of 1 to 1.7."></div></article></div></section>
 <section id="education"><h2>Education</h2>
-<article><h3>Hong Kong University of Science and Technology (Guangzhou)</h3><p>Ph.D. in Artificial Intelligence<br><small>Sep 2023 – Mar 2027 (expected)</small></p></article>
-<article><h3>Sun Yat-sen University</h3><p>Master’s in Computer Science<br><small>Sep 2016 – Jun 2019</small></p></article>
+<article><h3>Hong Kong University of Science and Technology (Guangzhou)</h3><p>Ph.D. in Artificial Intelligence (Advisor: Prof. Lionel M. Ni)<br><small>Sep 2023 – Mar 2027 (expected)</small></p></article>
+<article><h3>Sun Yat-sen University</h3><p>Master’s in Computer Science (Advisor: Prof. Liang Lin)<br><small>Sep 2016 – Jun 2019</small></p></article>
 <article><h3>Sun Yat-sen University</h3><p>Bachelor’s in Software Engineering<br><small>Sep 2012 – Jun 2016</small></p></article>
 </section>
 </div></main></div></body></html>
